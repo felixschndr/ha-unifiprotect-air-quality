@@ -1,0 +1,17 @@
+.idea
+.env
+.venv/
+**/__pycache__/
+
+# Ignore MacOS hidden files
+**/._*
+**/.DS_Store
+
+# pytest-cov
+.coverage
+htmlcov/
+coverage.xml
+coverage.json
+
+# Output of scripts/dump_sensors.py, holds real device data
+sensors.json

@@ -1,0 +1,14 @@
+{
+  "domain": "unifiprotect_air_quality",
+  "name": "UniFi Protect Air Quality",
+  "after_dependencies": ["unifiprotect"],
+  "categories": ["sensors.air_quality"],
+  "codeowners": ["@felixschndr"],
+  "config_flow": true,
+  "documentation": "https://github.com/felixschndr/ha-unifiprotect-air-quality",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/felixschndr/ha-unifiprotect-air-quality/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

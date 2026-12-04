@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UniFi-Protect-Konsole",
+        "description": "Wähle die UniFi-Protect-Konsole, deren Luftqualitätssensoren hinzugefügt werden sollen. Ihre Anmeldung wird mitbenutzt, dafür braucht sie neben dem API-Key einen lokalen Benutzer.",
+        "data": {
+          "protect_entry_id": "Konsole"
+        }
+      }
+    },
+    "error": {
+      "not_loaded": "Diese UniFi-Protect-Konsole ist nicht geladen. Behebe das zuerst auf der Seite der UniFi-Protect-Integration.",
+      "public_only": "Diese UniFi-Protect-Konsole ist nur mit einem API-Key eingerichtet. Füge einen lokalen Benutzer hinzu, die Messwerte brauchen die private API."
+    },
+    "abort": {
+      "already_configured": "Diese Konsole ist bereits hinzugefügt.",
+      "no_protect": "Richte zuerst die UniFi-Protect-Integration ein."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "vape": {
+        "name": "Vape"
+      },
+      "tvoc": {
+        "name": "TVOC"
+      },
+      "voc_index": {
+        "name": "VOC-Index"
+      },
+      "nox_index": {
+        "name": "NOx-Index"
+      }
+    }
+  }
+}
